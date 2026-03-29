@@ -1,2 +1,1 @@
-# Space SHMUP
-
+Enhancement: Enabled collision on the shields of Enemy_04 by adding the shields parts to the Enemy layer. This enhancement makes the combat more realistic, because the projectiles are no longer phasing through the enemies shields, especially noticeable on the left and right shields. The enhancement also creates a “weak spot” on Enemy_04, where the left and right shields meet in the bottom-middle.
